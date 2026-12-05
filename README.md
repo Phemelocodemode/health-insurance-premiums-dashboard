@@ -6,11 +6,13 @@ It was developed to strengthen my data analysis and dashboard design skills, foc
 📊 **Live Dashboard:**
 *https://public.tableau.com/shared/8TQM4JC4J?:display_count=n&:origin=viz_share_link*
 
+![Dashboard screenshot](dashboard-screenshot.png)
+
 ---
 
 ## **📌 Project Overview**
 
-The dataset contains premium-related financial information for multiple insurance companies between 2013–2017.
+The dataset contains premium-related financial information (assets, liabilities, premiums written) for **85 insurance companies** between 2013–2017: 221 rows.
 The dashboard highlights:
 
 * Annual premium trends
@@ -59,26 +61,12 @@ Visual breakdown of insurer types such as **HMO**, **HMDI**, **A43**, and others
 
 ## **📁 Files in This Repository**
 
-| File                                 | Description                                   |
-| ------------------------------------ | --------------------------------------------- |
-| `dashboard-screenshot.png`           | A high-quality image of the Tableau dashboard |
-| `Health_Insurance_Dashboard.pdf`     | A detailed analysis report                    |
-| `data/health-insurance-premiums.csv` | Optional: dataset used for the dashboard      |
-| `README.md`                          | Project documentation                         |
-
----
-
-## **📘 PDF Report**
-
-The PDF summarizes:
-
-* Dataset description
-* Business questions
-* Data cleaning
-* Methodology
-* Dashboard walkthrough
-* Key insights
-* Recommendations
+| File | Description |
+| --- | --- |
+| `dashboard-screenshot.png` | Screenshot of the Tableau dashboard |
+| `dashboard.twb` | Tableau workbook (open in Tableau Desktop or Tableau Public) |
+| `data/health-insurance-premiums-on-policies-written-in-new-york-annually-1.csv` | Dataset used for the dashboard |
+| `README.md` | Project documentation |
 
 ---
 
